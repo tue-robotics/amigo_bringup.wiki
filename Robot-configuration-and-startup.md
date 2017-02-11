@@ -1,2 +1,2 @@
 #Amigo configuration and startup#
-
+Bringing up the robot involves making the hardware and software work closely together. Synchronization is of the utmost importance, because if the state of the hardware is different from the state that the software thinks the hardware is in, accidents will happen!
